@@ -1,3 +1,4 @@
+```
                                                   App
                                                    |
                                                  Router
@@ -9,3 +10,4 @@ NavbarInst   Courses               ABC            Unassigned / Assigned         
                          CourseMenu    CoursePane(0..4)
                                ┌------------┴-----------┐
                          ABCApplicantTable(1..2)   ABCTableMenu
+```
