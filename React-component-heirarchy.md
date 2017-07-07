@@ -7,7 +7,7 @@ NavbarInst   Courses               ABC            Unassigned / Assigned         
          ┌------┴-----┐      ┌------┴-------┐      ┌-------┴--------------------┐    |           |
      CourseList  CourseForm  |              |  ApplicantTableMenu  ApplicantTable  <TBD>   AssignmentForm
                              |              |                                           
-                         CourseMenu    CoursePane(0..4)
+                         CourseMenu    CoursePanel(0..4)
                                ┌------------┴-----------┐
                          ApplicantTable(1..2)   ApplicantTableMenu
 ```
