@@ -10,7 +10,8 @@ applicants: {
     address: string,  
     dept: string,  
     program: string,  
-    year: string  
+    year: string,
+    notes: string  
   }  
 }  
          
