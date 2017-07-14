@@ -1,3 +1,3 @@
-How do we authenticate user sessions using the university's UTORID authentication system.
+How do we authenticate user sessions using the university's UTORID authentication system?
 Run by CNS central network services.
 infrastructure is based on shibboleth
