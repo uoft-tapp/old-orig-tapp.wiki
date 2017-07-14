@@ -4,7 +4,7 @@ This may occur with HTTP requests that contain `"Content-Type": "application/jso
 
 This can be prevented by removing the `Content-Type` header field.
 
-### Rails warnings
+### React warnings
 
 #### Navbar
 
