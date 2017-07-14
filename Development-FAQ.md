@@ -1,0 +1,25 @@
+### Rails server hangs on certain HTTP requests
+
+This may occur with HTTP requests that contain `"Content-Type": "application/json"` in the header but have no request body (eg. GET requests). The server is [configured](https://github.com/uoft-tapp/tapp/blob/master/config/puma.rb#L7) to allow multithreading. However, when parsing more than one of these requests (on multiple threads), deadlocking causes the server to hang. This issue has been [submitted](https://github.com/rails/rails/issues/29693) by @freeatnet. 
+
+This can be prevented by removing the `Content-Type` header field.
+
+### Rails warnings
+
+#### Navbar
+
+The following warning messages (or equivalent) are expected:
+```
+Warning: validateDOMNesting(...): <a> cannot appear as a descendant of <a>. See Auth > MenuItem > SafeAnchor > a > ... > Link > a.
+
+Warning: validateDOMNesting(...): <a> cannot appear as a descendant of <a>. See ViewTabs > NavItem > SafeAnchor > a > ... > Link > a.
+```
+This is caused by nesting React Router `Link` components inside React Bootstrap `NavItem` components (eg. <https://github.com/uoft-tapp/tapp/blob/master/app/javascript/app/components/navbar.js#L66>). 
+
+The `NavItem` component is rendered as an anchor `<a>` inside a list item `<li>`. The `Link` component is rendered inside this anchor as another anchor.
+
+Given that this issue occurs because of the structure of library React components, it would be resolvable by rewriting the `Navbar` component without the use of React Bootstrap `NavItem` components. Otherwise, the warnings are expected and should be ignored.
+
+### Navbar tab styling doesn't change when a tab is 'active'
+
+The current [Navbar](https://github.com/uoft-tapp/tapp/blob/master/app/javascript/app/components/navbar.js#L65) component code is repetitive and could be refactored by creating a custom component that contains a `NavItem` and its contents. However, the React Bootstrap `Navbar` `activeKey` system, which appropriately styles a `NavItem` with the `active` property, applies the `active` property to its immediate children. If its immediate children are not `NavItem` components (eg. if they are custom React components that contain `NavItem`s), `active` will not be applied intelligently and the expected tab styling will not occur.
