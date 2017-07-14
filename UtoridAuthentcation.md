@@ -5,8 +5,10 @@ infrastructure is based on shibboleth
 ![](https://github.com/uoft-tapp/tapp/blob/master/docs/whiteboard-photos/shibboleth.jpg)
 
 In this picture there is a "reverse proxy server". 
-Max, just before he left, configured nginx to do this for dcsis.. was still an experiment/prototoype.
-Anyhow, his nginx config file follows
+Max, just before he left, configured nginx to do this for dcsis.
+
+
+Max's experiment/prototoype nginx config file follows. A lot of is is probably specific to django.. but shib is mentioned.
 
 ```
     #FastCGI authorizer for Auth Request module
