@@ -2,4 +2,5 @@ How do we authenticate user sessions using the university's UTORID authenticatio
 Run by CNS central network services.
 infrastructure is based on shibboleth
 
-![](https://github.com/uoft-tapp/tapp/tree/master/docs/whiteboard-photos/shibboleth.jpg)
+![](https://github.com/uoft-tapp/tapp/blob/master/docs/whiteboard-photos/shibboleth.jpg)
+
