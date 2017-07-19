@@ -8,17 +8,19 @@ This can be prevented by removing the `Content-Type` header field.
 
 #### Navbar
 
-The following warning messages (or equivalent) are expected:
+~~The following warning messages (or equivalent) are expected:~~
 ```
 Warning: validateDOMNesting(...): <a> cannot appear as a descendant of <a>. See Auth > MenuItem > SafeAnchor > a > ... > Link > a.
 
 Warning: validateDOMNesting(...): <a> cannot appear as a descendant of <a>. See ViewTabs > NavItem > SafeAnchor > a > ... > Link > a.
 ```
-This is caused by nesting React Router `Link` components inside React Bootstrap `NavItem` components (eg. <https://github.com/uoft-tapp/tapp/blob/master/app/javascript/app/components/navbar.js#L66>). 
+~~This is caused by nesting React Router `Link` components inside React Bootstrap `NavItem` components (eg. <https://github.com/uoft-tapp/tapp/blob/master/app/javascript/app/components/navbar.js#L66>).~~
 
-The `NavItem` component is rendered as an anchor `<a>` inside a list item `<li>`. The `Link` component is rendered inside this anchor as another anchor.
+~~The `NavItem` component is rendered as an anchor `<a>` inside a list item `<li>`. The `Link` component is rendered inside this anchor as another anchor.~~
 
-Given that this issue occurs because of the structure of library React components, it would be resolvable by rewriting the `Navbar` component without the use of React Bootstrap `NavItem` components. Otherwise, the warnings are expected and should be ignored.
+~~Given that this issue occurs because of the structure of library React components, it would be resolvable by rewriting the `Navbar` component without the use of React Bootstrap `NavItem` components. Otherwise, the warnings are expected and should be ignored.~~
+
+This issue has now been resolved by rewriting the `Navbar` component without using React Bootstrap `NavItem` components.
 
 ### Navbar tab styling doesn't change when a tab is 'active'
 
