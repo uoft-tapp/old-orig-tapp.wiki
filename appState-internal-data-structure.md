@@ -31,10 +31,6 @@ applications: {
   }]
 }
 
-assignmentCounts: {
-  positionId: int
-}
-
 assignments: {
   applicantId: [{
     positionId: int,
@@ -53,6 +49,7 @@ courses: {
     estimatedPositions: int,
     estimatedEnrol: int,
     positionHours: int,
+    assignmentCount: int,
     qual: string,
     resp: string
   }
