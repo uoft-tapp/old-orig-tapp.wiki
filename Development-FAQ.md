@@ -31,3 +31,5 @@ The current [Navbar](https://github.com/uoft-tapp/tapp/blob/master/app/javascrip
 The state of the `App` component does not change when the `appState` object changes, given that we do not set its state. We pass in `appState` as a prop to the component rendered by `App`, but React does not detect changes in the `_data` container in `appState` when it is used as a prop. Thus, we use `forceUpdate()` to force React to re-render App (and the rest of the React DOM) when we detect that `appState` has changed. This may be an unideal solution if  you believe that `forceUpdate()` should only be used to override React's "normal" way of doing things.
 
 An alternative would be to set `appState` to be part of the state of `App`, and to update it when we detect that `appState` has changed. The use of `setState()` should cause React to re-render this component and its children.
+
+### AppState structure
