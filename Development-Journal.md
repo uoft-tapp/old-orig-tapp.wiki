@@ -51,3 +51,7 @@ This means that we can organize (1) and (2) using whatever data structures we wa
 **Goal 2:** We want to take advantage of React's "intelligent"/"automagic" rendering by ensuring that components know when appState was updated, so that they can re-render as appropriate.
 
 Thus, we want to protect appState and effectively make it opaque to our components, while still informing the components that appState has changed.
+***
+Initially, I chose Backbone (and the extension [Backbone Nested](https://github.com/afeld/backbone-nested)) to store (1) and (2). The primary attraction of the Backbone Model object is that, when changes to the model are made using Backbone's `get` and `set` methods, the model produces `change` events. Backbone also allows other objects/functions to subscribe to those `change` events. This seemed like a natural fit for our app: we could allow component(s) to listen to our Backbone data container model, and re-render when they heard a `change` event.
+
+However, I made the mistake of thinking that the data returned by the model `get` function was a deep copy of the actual data stored in the model. That was not the case, and hence, many (if not most) of our getter functions in (3) produce side-effects on (1) and (2).
