@@ -40,3 +40,14 @@ appState is a container for 3 types of information:
 1. Data from our app's backend (eg. the list of applicants)
 2. State information associated with our view components (eg. which navbar tab is currently selected)
 3. Functions for getting and setting (1) and (2)
+
+We want to ensure that (1) is kept completely consistent with the data stored in the back-end. This means that, when we want to make a change to that data, we make the change in the back-end (using an API call), and only when we know that the change was made successfully do we update (1) correspondingly.
+
+We also want to keep track of which changes are being made to (1) and (2), and to reduce the complexity of our component logic. Thus, we only allow components to modify (1) and (2) using (3). 
+This means that we can organize (1) and (2) using whatever data structures we want, and change the data structures as necessary, without having to inform our components. For example, we may store our applicants in (1) in a list, but decide to use a Javascript object instead. The change will be made in (1) and in any associated getters and setters in (3). Meanwhile, our components will continue using those getters and setters without knowing (or needing to know) that the change was made.
+
+**Goal 1:** Although appState is passed as a single large object to our components, the components only use (3), and we want to ensure that they are not able to (accidentally or intentionally) modify (1) or (2) directly.
+
+**Goal 2:** We want to take advantage of React's "intelligent"/"automagic" rendering by ensuring that components know when appState was updated, so that they can re-render as appropriate.
+
+Thus, we want to protect appState and effectively make it opaque to our components, while still informing the components that appState has changed.
