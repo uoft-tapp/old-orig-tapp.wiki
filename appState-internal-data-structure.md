@@ -30,7 +30,19 @@ applications: {
     specialNeeds: string  
   }]
 }
-    
+
+assignmentCounts: {
+  positionId: int
+}
+
+assignments: {
+  applicantId: [{
+    positionId: int,
+    hours: int
+    id: int
+  }]
+}
+
 courses: {
   positionId: {
     round: string,
@@ -41,18 +53,9 @@ courses: {
     estimatedPositions: int,
     estimatedEnrol: int,
     positionHours: int,
-    assignmentCount: int,
     qual: string,
     resp: string
   }
-}
-
-assignments: {
-  applicantId: [{
-    positionId: int,
-    hours: int
-    id: int
-  }]
 }
 
 instructors: {
