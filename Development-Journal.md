@@ -60,3 +60,9 @@ For example, in `getUnassignedApplicants` [as it was originally written](https:/
 One way to remedy the situation is to wrap the Backbone model `get` and `set` methods in our own methods, which ensure that the data returned/passed in is a deep copy. I have implemented this solution in [PR #107](https://github.com/uoft-tapp/tapp/pull/107): specifically, I have used `JSON.parse(JSON.stringify(...))` to [make a deep copy of the data](https://github.com/uoft-tapp/tapp/blob/acfa0c6c4f63b69be6811e5325ea2ba02328a340/app/javascript/app/appState.js#L86) where needed. Note that there may be faster methods of deep copying Javascript data.
 
 In this PR, I have added additional protection to (1) and (2) by storing these in a [local appState constructor variable](https://github.com/uoft-tapp/tapp/blob/acfa0c6c4f63b69be6811e5325ea2ba02328a340/app/javascript/app/appState.js#L76). Because this is a local variable, it is accessible only from within the constructor. Our wrapper `get` and `set` functions are also defined in the constructor, although they are class functions, which gives them access to that variable and its internal data. However, functions defined outside the constructor do not have that access.
+
+However, a downside of this approach is that it is significantly (2-3 times) slower than before when modifying large amounts of data in appState (for example, when loading a list of applicants).
+***
+Another remedy may be to change the type of the appState container for (1) and (2) - perhaps to an [Immutable](https://facebook.github.io/immutable-js/) object?
+
+Ultimately, it would be good to find a solution that does not require rewriting many of the functions in (3).
