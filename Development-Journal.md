@@ -33,3 +33,10 @@ The state of the `App` component does not change when the `appState` object chan
 An alternative would be to set `appState` to be part of the state of `App`, and to update it when we detect that `appState` has changed. The use of `setState()` should cause React to re-render this component and its children.
 
 ### AppState structure
+
+One of the overarching principles of our app front-end is statelessness: our React components render and re-render based on the props they are passed, but maintain no internal state. This makes the components simple to test and reduces their complexity. The components are all passed a copy of a central state component (in a Redux-like model) which we call appState.
+
+appState is a container for 3 types of information:
+1. Data from our app's backend (eg. the list of applicants)
+2. State information associated with our view components (eg. which navbar tab is currently selected)
+3. Functions for getting and setting (1) and (2)
