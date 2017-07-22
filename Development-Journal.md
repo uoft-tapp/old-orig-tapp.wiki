@@ -63,6 +63,6 @@ In this PR, I have added additional protection to (1) and (2) by storing these i
 
 However, a downside of this approach is that it is significantly (2-3 times) slower than before when modifying large amounts of data in appState (for example, when loading a list of applicants).
 ***
-Another remedy may be to change the type of the appState container for (1) and (2) - perhaps to an [Immutable](https://facebook.github.io/immutable-js/) object?
+Another remedy may be to change the type of the appState container for (1) and (2) - perhaps to an [Immutable](https://facebook.github.io/immutable-js/) object? Or to an object of our own design, on which deep copying is done more quickly (consider the code [here](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/eval) under the heading *Accessing member properties*)?
 
 Ultimately, it would be good to find a solution that does not require rewriting many of the functions in (3).
