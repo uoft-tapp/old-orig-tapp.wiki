@@ -13,11 +13,13 @@ This is the dialog she fills in to book a contract for an existing student:
 
 This is the above with a few notes from a meeting with Marina:
 
-[HRIS screen shot with notes](https://github.com/uoft-tapp/tapp/blob/master/docs/pics/hris-add-contract-annotated.jpg)
+[HRIS screen shot with notes](images/hris-add-contract-annotated.jpg)
 
 This is the dialog to search for a person in HRIS:
 
-[HRIS screen shot showing search student](https://github.com/uoft-tapp/tapp/blob/master/docs/pics/hris-employee-search-screen.jpg)
+[HRIS screen shot showing search student](images/hris-employee-search-screen.jpg)
+
+[HRIS screen for adding a new TA](images/hris-new-employee-FastEntry.jpg)
 
 
 
