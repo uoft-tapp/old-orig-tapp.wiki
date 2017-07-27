@@ -6,4 +6,6 @@ See Karen's shared [google drive folder ](https://drive.google.com/drive/folders
 
 [UtoridAuthentication](UtoridAuthentication)
 
+[How do add images (screenshots, whiteboard shots) to this wiki](HowToAddImagesOrOtherFilesToThisWiki)
+
 
