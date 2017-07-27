@@ -2,7 +2,7 @@ How do we authenticate user sessions using the university's UTORID authenticatio
 Run by CNS central network services.
 infrastructure is based on shibboleth
 
-![](https://github.com/uoft-tapp/tapp/blob/master/docs/whiteboard-photos/shibboleth.jpg)
+![](images/shibboleth.jpg)
 
 In this picture there is a "reverse proxy server". 
 Max, just before he left, configured nginx to do this for dcsis.
