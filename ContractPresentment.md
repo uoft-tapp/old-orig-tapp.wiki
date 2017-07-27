@@ -21,5 +21,7 @@ This is the dialog to search for a person in HRIS:
 
 [HRIS screen for adding a new TA](images/hris-new-employee-FastEntry.jpg)
 
+[[images/hris-new-employee-FastEntry.jpg]]
+
 
 
