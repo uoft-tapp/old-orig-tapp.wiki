@@ -9,7 +9,7 @@ Warning, the following may be offensive or disturbing to some audiences..
 
 This is the dialog she fills in to book a contract for an existing student:
 
-[HRIS screen shot showing how contract is entered](https://github.com/uoft-tapp/tapp/blob/master/docs/pics/hris-add-contract.jpg)
+[HRIS screen shot showing how contract is entered](images/hris-add-contract.jpg)
 
 This is the above with a few notes from a meeting with Marina:
 
