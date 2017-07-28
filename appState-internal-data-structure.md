@@ -81,8 +81,47 @@ courses: {
 ```
 ### View data
 ```
-nav: {
-  role: string,
+"nav": {
+  "role": string,                             # instructor or administrator
+  "user": string,                             # username of current user
+  "selectedTab": string,                      # selected tab/view
+  "notifications": [string]                   # unread notifications
+}
 
+"alerts": [string]                            # active alerts
+
+"selectedApplicant": applicantId (int)        # applicant to display in open applicant modal
+
+"abcView": {
+  "selectedCourses": [positionId (int)],
+  "panelLayout": number,
+  "panelFields": {
+    positionId: {
+      "selectedSortFields": [[int1, int2]],   # int1 is an index into the list of fields used by ApplicantTableMenu
+                                              # int2 is the direction of the sort (-1 for down, 1 for up)
+      "selectedFilters": {
+        fieldIndex: categoryIndex (int)       # fieldIndex is an index into the list of fields used by ApplicantTableMenu
+                                              # categoryIndex is an index into the list of categories for the field
+      }
+  }
+}         
+
+"un-"/"assignedView": {
+  "selectedSortFields": [[int1, int2]],   # int1 is an index into the list of fields used by ApplicantTableMenu
+                                          # int2 is the direction of the sort (-1 for down, 1 for up)
+  "selectedFilters": {
+    fieldIndex: categoryIndex (int)       # fieldIndex is an index into the list of fields used by ApplicantTableMenu
+                                          # categoryIndex is an index into the list of categories for the field
+}
+
+"assignmentForm": {                       # used by AssignmentForm in the Applicant component
+  "panels": [{
+    "label": string,                      # panel header
+    "expanded": boolean                   # whether the panel is expanded
+  }],
+  "tempAssignments": [{
+    "positionId": int,
+    "hours": int
+  }]
 }
 ```
