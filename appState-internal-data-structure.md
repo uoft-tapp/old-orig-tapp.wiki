@@ -1,3 +1,5 @@
+### 
+
 ```
 applicants: {  
   applicantId: {  
@@ -34,8 +36,9 @@ applications: {
 assignments: {
   applicantId: [{
     positionId: int,
-    hours: int
-    id: int
+    hours: int,
+    id: int,
+    locked: boolean
   }]
 }
 
