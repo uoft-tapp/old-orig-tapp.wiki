@@ -23,17 +23,17 @@
   "fetching": int,
   "list": {
     applicantId: [{  
-      taTraining: boolean,  
-      academicAccess: boolean,  
-      round: string,  
-      prefs: [{positionId: int, preferred: bool}],
-      rawPrefs: string,  
-      exp: string,  
-      qual: string,  
-      skills: string,  
-      avail: string,  
-      other: string,  
-      specialNeeds: string  
+      "taTraining": boolean,  
+      "academicAccess": boolean,  
+      "round": string,  
+      "prefs": [{"positionId": int, "preferred": bool}],
+      "rawPrefs": string,  
+      "exp": string,  
+      "qual": string,  
+      "skills": string,  
+      "avail": string,  
+      "other": string,  
+      "specialNeeds": string  
     }]
   }
 }
