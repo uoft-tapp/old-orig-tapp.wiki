@@ -25,7 +25,6 @@
     applicantId: [{  
       "taTraining": boolean,  
       "academicAccess": boolean,  
-      "round": string,  
       "prefs": [{
         "positionId": int,
         "preferred": bool          # whether this course is ranked above the other courses in the application
@@ -66,7 +65,6 @@
       "estimatedPositions": int,
       "estimatedEnrol": int,
       "positionHours": int,
-      "assignmentCount": int,
       "qual": string,
       "resp": string
     }
