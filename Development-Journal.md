@@ -32,7 +32,7 @@ The state of the `App` component does not change when the `appState` object chan
 
 An alternative would be to set `appState` to be part of the state of `App`, and to update it when we detect that `appState` has changed. The use of `setState()` should cause React to re-render this component and its children.
 
-### AppState structure
+### [WIP] AppState structure
 
 One of the overarching principles of our app front-end is statelessness: our React components render and re-render based on the props they are passed, but maintain no internal state. This makes the components simple to test and reduces their complexity. The components are all passed a copy of a central state component (in a Redux-like model) which we call appState.
 
@@ -66,3 +66,5 @@ However, a downside of this approach is that it is significantly (2-3 times) slo
 Another remedy may be to change the type of the appState container for (1) and (2) - perhaps to an [Immutable](https://facebook.github.io/immutable-js/) object? Or to an object of our own design, on which deep copying is done more quickly (consider the code [here](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/eval) under the heading *Accessing member properties*)?
 
 Ultimately, it would be good to find a solution that does not require rewriting many of the functions in (3).
+
+### [WIP] Immutable `has*` and `get*` fail for applicants/applications/etc. that exist
