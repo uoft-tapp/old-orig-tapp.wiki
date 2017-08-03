@@ -47,11 +47,10 @@
       "positionId": int,
       "hours": int,
       "id": int,                   # ID of the assignment itself
+      "locked": bool
     }]
   }
 }
-
-"lockedAssignments": [assignmentId (int)]
 
 "courses": {
   "fetching": int,                 # count of currently active GET requests for this resource
