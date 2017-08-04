@@ -90,6 +90,8 @@
 
 "selectedApplicant": applicantId (int)        # applicant to display in open applicant modal
 
+"selectedRound": roundId (int)
+
 "abcView": {
   "selectedCourses": [positionId (int)],
   "panelLayout": number,
