@@ -78,6 +78,7 @@ Thus, although the structure for much of our appState data is `{ numerical id: d
 
 The issue occurs when, elsewhere in our application, we attempt to reference a property in appState using Immutable's `get*` with a numerical key. As per the Immutable documentation:
 > Property access for JavaScript Objects first converts the key to a string, but since Immutable Map keys can be of any type the argument to get() is not altered.
+
 This means that the numerical key does not exist in our Immutable object; we must use the equivalent string key instead.
 
 The (hacky) workaround has been to convert numerical ids to strings in our appState functions where they are being used to access appState properties (eg. [appState.js#L647](https://github.com/uoft-tapp/tapp/blob/4d14650ea94fbed38c0afd005476f83a5f8a1b24/app/javascript/app/appState.js#L647)), and, when using these numerical ids as references elsewhere in appState, to use strings rather than numbers (eg. [appState.js#L371](https://github.com/uoft-tapp/tapp/blob/a0cca654b960ed049ead06130b18d0f1a3bd1df3/app/javascript/app/appState.js#L371)).
