@@ -1,7 +1,7 @@
 ```
                                                   App
                                           ┌--------┼--------------------------------------┐
-                                        Navbar   Router                             ApplicantModal
+                                        Navbar   Router                             ApplicantModal   
            ┌-------------------┬-------------------┴-------┬-------------------┐          |
         Courses               ABC                Unassigned / Assigned      Summary   Applicant  
     ┌------┴-----┐      ┌------┴-------┐      ┌------------┴---------┐                    |
