@@ -67,4 +67,17 @@ Another remedy may be to change the type of the appState container for (1) and (
 
 Ultimately, it would be good to find a solution that does not require rewriting many of the functions in (3).
 
-### [WIP] Immutable `has*` and `get*` fail for applicants/applications/etc. that exist
+### Immutable `has*` and `get*` fail for applicants/applications/etc. that exist
+
+Data that is fetched from the database is received and parsed as JSON object. However, when we [insert this data](https://github.com/uoft-tapp/tapp/blob/a0cca654b960ed049ead06130b18d0f1a3bd1df3/app/javascript/app/appState.js#L937) into our appState data container, we need to convert it to a (nested) Immutable object using [Immutable's `fromJS()`](http://facebook.github.io/immutable-js/docs/#/fromJS).
+
+Unfortunately, as the documentation for `forJS` explains:
+> when using JS objects to construct Immutable Maps, [...] JavaScript Object properties are always strings, even if written in a quote-less shorthand, while Immutable Maps accept keys of any type.
+
+Thus, although the structure for much of our appState data is `{ numerical id: data }`, the numerical ids that are used as keys are stored as strings rather than as numbers. For example, our [list of courses](https://github.com/uoft-tapp/tapp/wiki/appState-internal-data-structure#db-data) is originally a JS object that has a numerical positionId keys. However, when a list of courses is converted to an Immutable object using `toJS` those positionId keys are stored as strings.
+
+The issue occurs when, elsewhere in our application, we attempt to reference a property in appState using Immutable's `get*` with a numerical key. As per the Immutable documentation:
+> Property access for JavaScript Objects first converts the key to a string, but since Immutable Map keys can be of any type the argument to get() is not altered.
+This means that the numerical key does not exist in our Immutable object; we must use the equivalent string key instead.
+
+The (hacky) workaround has been to convert numerical ids to strings in our appState functions where they are being used to access appState properties (eg. [appState.js#L647](https://github.com/uoft-tapp/tapp/blob/4d14650ea94fbed38c0afd005476f83a5f8a1b24/app/javascript/app/appState.js#L647)), and, when using these numerical ids as references elsewhere in appState, to use strings rather than numbers (eg. [appState.js#L371](https://github.com/uoft-tapp/tapp/blob/a0cca654b960ed049ead06130b18d0f1a3bd1df3/app/javascript/app/appState.js#L371)).
