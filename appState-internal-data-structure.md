@@ -14,7 +14,8 @@
       "dept": string,  
       "program": string,  
       "year": string,
-      "notes": string  
+      "notes": string,
+      "fullTime": boolean
     }
   }  
 }  
