@@ -79,6 +79,8 @@
     instructorId: name (string)
   }
 }
+
+"importing": int                   # count of currently active import requests to the database
 ```
 ### View data
 ```
