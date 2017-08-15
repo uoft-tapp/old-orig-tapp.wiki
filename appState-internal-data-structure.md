@@ -66,7 +66,7 @@
       "estimatedEnrol": int,
       "positionHours": int,
       "cap": int,
-      "watilist": int,
+      "waitlist": int,
       "qual": string,
       "resp": string
     }
