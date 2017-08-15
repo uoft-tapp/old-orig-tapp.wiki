@@ -65,6 +65,8 @@
       "estimatedPositions": int,
       "estimatedEnrol": int,
       "positionHours": int,
+      "cap": int,
+      "watilist": int,
       "qual": string,
       "resp": string
     }
