@@ -10,3 +10,9 @@ See Karen's Tapp shared [google drive folder](https://drive.google.com/drive/fol
 
 [docker network drawing](https://docs.google.com/drawings/d/1W7JYyipnMJYfrsk8NOhNZNEycJY0sFNIYOsrJxHaaIE/pub?w=960&h=720)
 [(google drawing src)](https://docs.google.com/drawings/d/1W7JYyipnMJYfrsk8NOhNZNEycJY0sFNIYOsrJxHaaIE/edit)
+
+We want to follow the gitflow recipe for managing features, hotfixes, and releases as described by 
+[nvie](http://nvie.com/posts/a-successful-git-branching-model/) and implemented by [git-flow](https://github.com/nvie/gitflow)
+
+Here's my rendition, meant to be pinned to the wall:
+[gitflow diagram](https://docs.google.com/drawings/d/1ORbcZXyWvdqzEMEpzWOdELC71Qc5taTuhj_4nyHzoUQ/pub?w=960&h=720)
