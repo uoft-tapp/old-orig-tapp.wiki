@@ -10,4 +10,6 @@ See Karen's Tapp shared [google drive folder](https://drive.google.com/drive/fol
 
 [How do add images (screenshots, whiteboard shots) to this wiki](HowToAddImagesOrOtherFilesToThisWiki)
 
+[docker network drawing](https://docs.google.com/drawings/d/1W7JYyipnMJYfrsk8NOhNZNEycJY0sFNIYOsrJxHaaIE/pub?w=960&h=720)
+
 
