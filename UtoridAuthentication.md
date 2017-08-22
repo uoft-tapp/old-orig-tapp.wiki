@@ -10,6 +10,8 @@ In this picture there is a "reverse proxy server".
 
 [http://sites.utoronto.ca/security/projects/SP-install.htm](http://sites.utoronto.ca/security/projects/SP-install.htm)
 
+[sp-attribute-config.htm](http://sites.utoronto.ca/security/projects/sp-attribute-config.htm)
+
 ## Maxim experiments
 Max, just before he left, configured nginx to do this for dcsis.
 
