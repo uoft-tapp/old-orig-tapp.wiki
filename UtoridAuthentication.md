@@ -10,6 +10,8 @@ In this picture there is a "reverse proxy server".
 
 [http://sites.utoronto.ca/security/projects/SP-install.htm](http://sites.utoronto.ca/security/projects/SP-install.htm)
 
+the following seems to describe information that becomes available if we further obtain access to the shib LDAP service:
+
 [sp-attribute-config.htm](http://sites.utoronto.ca/security/projects/sp-attribute-config.htm)
 
 ## Maxim experiments
