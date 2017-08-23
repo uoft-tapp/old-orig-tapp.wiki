@@ -23,5 +23,5 @@ Here's my rendition, meant to be pinned to the wall:
 
 shib: [must read for basic definitions: https://www.shibboleth.net/index/basic/](https://www.shibboleth.net/index/basic/)
 
-[UtoridAuthentication](UtoridAuthentication)
+UofT Internal Network Services recipes are hard to follow: [UtoridAuthentication](UtoridAuthentication)
 
