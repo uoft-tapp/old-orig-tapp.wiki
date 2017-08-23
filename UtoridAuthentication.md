@@ -12,6 +12,8 @@ In this picture there is a "reverse proxy server".
 
 [http://sites.utoronto.ca/security/projects/shibboleth.htm](http://sites.utoronto.ca/security/projects/shibboleth.htm)
 
+site suggests that if we are "intramural" we will have access to utorid amongst request headers forwarded to us.
+
 [http://sites.utoronto.ca/security/projects/SP-install.htm](http://sites.utoronto.ca/security/projects/SP-install.htm)
 
 the following seems to describe information that becomes available if we further obtain access to the shib LDAP service:
