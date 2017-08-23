@@ -1,4 +1,10 @@
-See our github repo for a real run through, complete with a few mistakes
+See our github repo for a real run through, complete with a few mistakes.
+
+
+
+As a learning tool, the recipe still needs a lot of work.
+I think we need a stricter convention for naming the PR's so the merge commit comments tell the tale.
+
 
 ```
 98018bb * origin/r1 r1 bump version to 1
