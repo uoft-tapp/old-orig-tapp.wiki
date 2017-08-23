@@ -17,6 +17,8 @@ We want to follow the gitflow recipe for managing features, hotfixes, and releas
 Here's my rendition, meant to be pinned to the wall:
 [gitflow diagram](https://docs.google.com/drawings/d/1ORbcZXyWvdqzEMEpzWOdELC71Qc5taTuhj_4nyHzoUQ/pub?w=960&h=720)
 
+Following is a "published" [google drawing](https://docs.google.com/drawings/d/1ORbcZXyWvdqzEMEpzWOdELC71Qc5taTuhj_4nyHzoUQ/edit)
+
 ![matz gitflow pic](https://docs.google.com/drawings/d/1ORbcZXyWvdqzEMEpzWOdELC71Qc5taTuhj_4nyHzoUQ/pub?w=960&h=720)
 
 ### Lots to learn. Save notes somewhere!
