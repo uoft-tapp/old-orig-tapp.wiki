@@ -2,11 +2,15 @@ How do we authenticate user sessions using the university's UTORID authenticatio
 Run by CNS central network services.
 infrastructure is based on shibboleth
 
+must read for basic definitions: [https://www.shibboleth.net/index/basic/](https://www.shibboleth.net/index/basic/)
+
 ![](images/shibboleth.jpg)
 
 In this picture there is a "reverse proxy server". 
 
 ## uoft shibboleth
+
+[http://sites.utoronto.ca/security/projects/shibboleth.htm](http://sites.utoronto.ca/security/projects/shibboleth.htm)
 
 [http://sites.utoronto.ca/security/projects/SP-install.htm](http://sites.utoronto.ca/security/projects/SP-install.htm)
 
