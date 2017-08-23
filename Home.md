@@ -22,6 +22,8 @@ Following is a "published" [tapp-gitflow google drawing](https://docs.google.com
 
 ![matz gitflow pic](https://docs.google.com/drawings/d/1ORbcZXyWvdqzEMEpzWOdELC71Qc5taTuhj_4nyHzoUQ/pub?w=960&h=720)
 
+## Our process
+
 Our process described in context of an experiment [GithubGitFlowExperiment](GithubGitFlowExperiment)
 
 ### Lots to learn. Save notes somewhere!
