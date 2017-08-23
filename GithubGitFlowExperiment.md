@@ -2,6 +2,7 @@ See our github repo for a real run through, complete with a few mistakes.
 
 this is what i was trying to do. red text in [] are proposed PR naming convention:
 
+warning: this is a lousy job. I'll try and redo it.
 ![](images/gitflow-whiteboard.jpg)
 
 As a learning tool, the recipe still needs a lot of work.
