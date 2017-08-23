@@ -19,7 +19,7 @@ Here's my rendition, meant to be pinned to the wall:
 
 
 ### Lots to learn. Save notes somewhere!
-[StudyNotes](StudyNotes)
+[RevProxyStudyNotes](RevProxyStudyNotes)
 
 [UtoridAuthentication](UtoridAuthentication)
 
