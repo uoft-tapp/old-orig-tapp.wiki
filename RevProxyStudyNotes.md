@@ -2,7 +2,8 @@
 
 note first challenge is the reverse proxy
 
-Here's a very clear blog post that sets out to solve a very similar problem as to what we are trying to do:
+Here's a very clear blog post that sets out to solve a very similar problem as to what we are trying to do. 
+(Our situation might be more complex as one of our microservices needs to access the other)
 
 [https://diarmuid.ie/blog/using-nginx-as-a-reverse-proxy-for-developing-microservice-with-docker-compose/](https://diarmuid.ie/blog/using-nginx-as-a-reverse-proxy-for-developing-microservice-with-docker-compose/)
 
