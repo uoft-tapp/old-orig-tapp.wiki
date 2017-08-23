@@ -21,5 +21,7 @@ Here's my rendition, meant to be pinned to the wall:
 ### Lots to learn. Save notes somewhere!
 [RevProxyStudyNotes](RevProxyStudyNotes)
 
+shib: [must read for basic definitions: https://www.shibboleth.net/index/basic/](https://www.shibboleth.net/index/basic/)
+
 [UtoridAuthentication](UtoridAuthentication)
 
