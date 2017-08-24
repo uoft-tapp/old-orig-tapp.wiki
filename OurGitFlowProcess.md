@@ -25,7 +25,7 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 1. create [feature] PR#2 proposing to merge f1 into development. PR name should begin with [feature].
 1.merge hotfix PR#1 to master
 1. merge feature PR#2 to development
-1. create PR#3 to sync hotfix h1 to development. PR name should begin with [sync-hotfix]
+1. create [sync-hotfix] PR#3 proposing to merge h1 to development. PR name should begin with [sync-hotfix]
 1. merge PR#3
 1. create first release branch r1 off development
 1. commit bump of version number in version.h [fcb587](https://github.com/jmzaleski/gitflow-process-illustration/commit/fcb58f77ee0d46100ab5fd7e0d45678e3c532381)
