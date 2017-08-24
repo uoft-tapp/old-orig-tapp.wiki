@@ -34,6 +34,35 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 1. merge PR#4 to master
 1. merge PR#5 to development
 
+### short git log for above
+```
+Commits in HEAD
+90908ec *   (HEAD -> refs/heads/master, refs/remotes/origin/master, refs/remotes/origin/HEAD) [release] Merge pull request #4 from jmzaleski/r1
+        |\  
+fcb58f7 | * origin/r1 r1 bump version to 1.0
+5a91ce3 | *   [sync-hotfix] Merge pull request #3 from jmzaleski/h1
+        | |\  
+82f44c7 | | *   origin/h1 h1 Merge branch 'development' into h1
+        | | |\  
+        | | |/  
+        | |/|   
+17d28ae | * |   [feature] Merge pull request #2 from jmzaleski/f1
+        | |\ \  
+1682319 | | * | origin/f1 Update source.c
+        | |/ /  
+5411a56 * | |   Merge pull request #1 from jmzaleski/h1
+        |\ \ \  
+        | |/ /  
+        |/| /   
+        | |/    
+a86df9c | * Update source.c
+        |/  
+d9f4093 * Create source.c
+eccb0f6 * Create version.h
+83a3d29 * Update README.md
+55b21db * commentary
+```
+
 ### git log for above
 
 ```
