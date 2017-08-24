@@ -1,6 +1,6 @@
 # Our team gitflow process
 
-There is a github repository in which we ran through a hotfix, feature and release.
+We created a github repository in which we ran through a hotfix, feature and release.
 
 [https://github.com/jmzaleski/gitflow-process-illustration](https://github.com/jmzaleski/gitflow-process-illustration)
 
