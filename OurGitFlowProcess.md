@@ -40,6 +40,9 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 
 ## screen shot of github commit history when done
 
+I missed a few of the commit messages. (Update source.c should have been something more descriptive).
+Also, I messed the commit message for PR #1. Should have had the prefix [hotfix]
+
 ![screen shot of github's commit log](images/github-commit-log.jpg)
 
 
