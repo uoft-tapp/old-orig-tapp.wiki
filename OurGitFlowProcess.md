@@ -21,4 +21,4 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 1. commit first hotfix to source.c commit: a86df9c
 1. create PR#1 proposing to merge h1 to master
 1. create feature branch f1 off development
-1. commit first feature to source.c commit: [https://github.com/jmzaleski/gitflow-process-illustration/commit/1682319331ec45800ee8f9f0b3ffa06c4dc22716](1682319)
+1. commit first feature to source.c commit: [1682319](https://github.com/jmzaleski/gitflow-process-illustration/commit/1682319331ec45800ee8f9f0b3ffa06c4dc22716)
