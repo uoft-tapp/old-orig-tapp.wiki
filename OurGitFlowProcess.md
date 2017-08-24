@@ -33,3 +33,107 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 1. create [sync-release] PR#5 proposing to merge r1 to development. PR name should begin with [sync-release]
 1. merge PR#4 to master
 1. merge PR#5 to development
+
+### git log for above
+
+```
+Commits in HEAD
+        *   commit 90908ec (HEAD -> refs/heads/master, refs/remotes/origin/master, refs/remotes/origin/HEAD)
+        |\  Merge: 5411a56 fcb58f7
+        | | Author: Mathew Zaleski <matz@zaleski.ca>
+        | | Date:   Thu Aug 24 11:34:36 2017 -0400
+        | | 
+        | |     [release] Merge pull request #4 from jmzaleski/r1
+        | |     
+        | |     [release] deploy r1
+fcb58f7 | * origin/r1 r1 
+        | | Author: Mathew Zaleski <matz@zaleski.ca>
+        | | Date:   Thu Aug 24 11:30:28 2017 -0400
+        | | 
+        | |     bump version to 1.0
+        | | 
+        | |  version.h | 2 +-
+        | |  1 file changed, 1 insertion(+), 1 deletion(-)
+5a91ce3 | *   
+        | |\  Merge: 17d28ae 82f44c7
+        | | | Author: Mathew Zaleski <matz@zaleski.ca>
+        | | | Date:   Thu Aug 24 11:25:33 2017 -0400
+        | | | 
+        | | |     [sync-hotfix] Merge pull request #3 from jmzaleski/h1
+        | | |     
+        | | |     [sync-hotfix] Update source.c
+        | | |     
+        | | |     conflict resolved  manually, using github conflict editor
+82f44c7 | | *   origin/h1 h1 
+        | | |\  Merge: a86df9c 17d28ae
+        | | |/  Author: Mathew Zaleski <matz@zaleski.ca>
+        | |/|   Date:   Thu Aug 24 11:24:29 2017 -0400
+        | | |   
+        | | |       Merge branch 'development' into h1
+17d28ae | * |   
+        | |\ \  Merge: d9f4093 1682319
+        | | | | Author: Mathew Zaleski <matz@zaleski.ca>
+        | | | | Date:   Thu Aug 24 11:20:30 2017 -0400
+        | | | | 
+        | | | |     [feature] Merge pull request #2 from jmzaleski/f1
+        | | | |     
+        | | | |     [feature] implement f1
+1682319 | | * | origin/f1 
+        | |/ /  Author: Mathew Zaleski <matz@zaleski.ca>
+        | | |   Date:   Thu Aug 24 11:10:30 2017 -0400
+        | | |   
+        | | |       Update source.c
+        | | |   
+        | | |    source.c | 1 +
+        | | |    1 file changed, 1 insertion(+)
+5411a56 * | |   
+        |\ \ \  Merge: d9f4093 a86df9c
+        | |/ /  Author: Mathew Zaleski <matz@zaleski.ca>
+        |/| /   Date:   Thu Aug 24 11:18:42 2017 -0400
+        | |/    
+        | |         Merge pull request #1 from jmzaleski/h1
+        | |         
+        | |         [hotfix]  h1
+a86df9c | * 
+        |/  Author: Mathew Zaleski <matz@zaleski.ca>
+        |   Date:   Thu Aug 24 11:07:28 2017 -0400
+        |   
+        |       Update source.c
+        |   
+        |    source.c | 1 +
+        |    1 file changed, 1 insertion(+)
+d9f4093 * 
+        | Author: Mathew Zaleski <matz@zaleski.ca>
+        | Date:   Thu Aug 24 11:05:42 2017 -0400
+        | 
+        |     Create source.c
+        | 
+        |  source.c | 1 +
+        |  1 file changed, 1 insertion(+)
+eccb0f6 * 
+        | Author: Mathew Zaleski <matz@zaleski.ca>
+        | Date:   Thu Aug 24 11:05:00 2017 -0400
+        | 
+        |     Create version.h
+        | 
+        |  version.h | 2 ++
+        |  1 file changed, 2 insertions(+)
+83a3d29 * 
+        | Author: Mathew Zaleski <matz@zaleski.ca>
+        | Date:   Thu Aug 24 10:59:46 2017 -0400
+        | 
+        |     Update README.md
+        | 
+        |  README.md | 28 ++++++++++++++++++++++++++++
+        |  1 file changed, 28 insertions(+)
+55b21db * 
+         Author: Mathew Zaleski <matz@zaleski.ca>
+         Date:   Thu Aug 24 10:58:53 2017 -0400
+         
+             commentary
+         
+          README.md | 2 ++
+          1 file changed, 2 insertions(+)
+
+
+```
