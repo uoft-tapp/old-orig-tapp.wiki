@@ -34,9 +34,14 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 1. merge PR#4 to master
 1. merge PR#5 to development
 
-screen shot of closed github PRs at end
+## screen shot of closed github PRs when done
 
-![](images/prs.jpg)
+![screen shot of github's PR view](images/prs.jpg)
+
+## screen shot of github commit history when done
+
+![screen shot of github's commit log](images/github-commit-log.jpg)
+
 
 ### short git log for above
 
