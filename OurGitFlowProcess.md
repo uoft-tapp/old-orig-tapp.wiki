@@ -42,15 +42,15 @@ Commits in HEAD
 fcb58f7 | * origin/r1 r1 bump version to 1.0
 5a91ce3 | *   [sync-hotfix] Merge pull request #3 from jmzaleski/h1
         | |\  
-82f44c7 | | *   origin/h1 h1 Merge branch 'development' into h1
+82f44c7 | | *   origin/h1 h1 Merge branch 'development' into h1 
         | | |\  
         | | |/  
         | |/|   
 17d28ae | * |   [feature] Merge pull request #2 from jmzaleski/f1
         | |\ \  
-1682319 | | * | origin/f1 Update source.c
+1682319 | | * | origin/f1 Update source.c **** bad commit message: should read implement feature 1
         | |/ /  
-5411a56 * | |   Merge pull request #1 from jmzaleski/h1
+5411a56 * | |   Merge pull request #1 from jmzaleski/h1 *** bad PR comment: should have [hotfix] prefix
         |\ \ \  
         | |/ /  
         |/| /   
