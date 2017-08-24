@@ -1,0 +1,14 @@
+# Our team gitflow process
+
+There is a github repository in which we ran through a hotfix, feature and release.
+
+[https://github.com/jmzaleski/gitflow-process-illustration](https://github.com/jmzaleski/gitflow-process-illustration)
+
+Git's a graph, right? So it is best illustrated with a graph:
+
+Made a google drawing, complete with links to commits and PR's:
+
+[https://docs.google.com/drawings/d/1XNMSbaUVdtSQ0AESnPUCZcDqIZdvGHv1LssARZLHON4/edit](google drawing of branch diagram)
+
+![published drawing](https://docs.google.com/drawings/d/e/2PACX-1vQqH7gNKdedgDsK5Q3NIZFlIp3jv5X27uygo6I5sRjQ2EIMJVORISWZxoeWiNeykPm_qt3NLfMmLz-i/pub?w=960&h=720)
+
