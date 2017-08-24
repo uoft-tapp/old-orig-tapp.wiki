@@ -10,5 +10,5 @@ Made a google drawing, complete with links to commits and PR's:
 
 [https://docs.google.com/drawings/d/1XNMSbaUVdtSQ0AESnPUCZcDqIZdvGHv1LssARZLHON4/edit](google drawing of branch diagram)
 
-![published drawing](https://docs.google.com/drawings/d/e/2PACX-1vQqH7gNKdedgDsK5Q3NIZFlIp3jv5X27uygo6I5sRjQ2EIMJVORISWZxoeWiNeykPm_qt3NLfMmLz-i/pub?w=960&h=720)
+!["published" rendering of above](https://docs.google.com/drawings/d/e/2PACX-1vQqH7gNKdedgDsK5Q3NIZFlIp3jv5X27uygo6I5sRjQ2EIMJVORISWZxoeWiNeykPm_qt3NLfMmLz-i/pub?w=960&h=720)
 
