@@ -22,9 +22,14 @@ Following is a "published" [tapp-gitflow google drawing](https://docs.google.com
 
 ![matz gitflow pic](https://docs.google.com/drawings/d/1ORbcZXyWvdqzEMEpzWOdELC71Qc5taTuhj_4nyHzoUQ/pub?w=960&h=720)
 
-## first rough attempt at illustrating our process
+## our gitflow-process
+See [OurGitFlowProcess](OurGitFlowProcess) for recipe.
 
-Our process described in context of an experiment [GithubGitFlowExperiment](GithubGitFlowExperiment)
+Preview is that we have an example repo for this diagram:
+![google drawing](https://docs.google.com/drawings/d/e/2PACX-1vQqH7gNKdedgDsK5Q3NIZFlIp3jv5X27uygo6I5sRjQ2EIMJVORISWZxoeWiNeykPm_qt3NLfMmLz-i/pub?w=960&h=720)
+
+## first rough attempt at illustrating our process
+first attempt was rough: [GithubGitFlowExperiment](GithubGitFlowExperiment)
 
 ### Lots to learn. Save notes somewhere!
 [RevProxyStudyNotes](RevProxyStudyNotes)
