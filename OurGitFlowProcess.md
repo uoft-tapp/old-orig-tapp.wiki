@@ -34,7 +34,14 @@ When I get a chance, I'll clone to a new repo, and follow [https://help.github.c
 1. merge PR#4 to master
 1. merge PR#5 to development
 
+screen shot of closed github PRs at end
+
+![](images/prs.jpg)
+
 ### short git log for above
+
+I goofed a few of the commit messages. (I did the whole exercise using the github UI.) I'm not sure what happened, but I think I might have typed the commit message into a comment box. Anyways, there are a couple of generic "update source.c" messages that should be more descriptive, eg: "implement f1". Similarly, I missed the prefix in the name of PR
+
 ```
 Commits in HEAD
 90908ec *   (HEAD -> refs/heads/master, refs/remotes/origin/master, refs/remotes/origin/HEAD) [release] Merge pull request #4 from jmzaleski/r1
