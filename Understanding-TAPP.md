@@ -43,6 +43,7 @@ This wrapper ties all of appState together and is crucial for getting the data f
 
 - [getOwnPropertyNames](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) 
 - [getPrototypeOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getPrototypeOf)
+- [spreadOperator (...)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator)
 
 Basically, a new instance of AppState is created (appStateInst) and getPrototypeOf returns _"the prototype"_ of that instance. getOwnPropertyNames then retrieves the names of all the methods of that prototype and then the magic happens!
 For each function (that is not the constructor), the name of the function is stored as a key in an object called _appState_. 
