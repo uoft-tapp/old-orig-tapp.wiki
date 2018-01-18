@@ -38,6 +38,18 @@ The reason TAPP uses Immutable is because the TAPP aplication has an assortment 
 **remove** is a method to remove an element in a list in **_data**
 
 ### Important Wrapper
- 
-![magicCode](https://imageshack.com/a/img922/6682/VMvLRE.png)
+
+This wrapper ties all of appState together and is crucial for getting the data from component to component.
+
+- [getOwnPropertyNames](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) 
+- [getPrototypeOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getPrototypeOf)
+
+Basically, a new instance of AppState is created (appStateInst) and getPrototypeOf returns _"the prototype"_ of that instance. getOwnPropertyNames then retrieves the names of all the methods of that prototype and then the magic happens!
+For each function (that is not the constructor), the name of the function is stored as a key in an object called _appState_. 
+
+Now the tricky part, each AppState function is wrapped in a function that checks if the return value of the AppState function is Immutable. If the return value is Immutable, it converts that value to a JS Object.
+Therefore, the components work with JS objects but AppState works with Immutable objects.
+
+
+![magicCode](https://imageshack.com/a/img924/1609/RV1vBX.png)
 
