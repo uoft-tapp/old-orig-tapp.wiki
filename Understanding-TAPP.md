@@ -1,4 +1,4 @@
-# TAPP - Breakdown of Backend
+# TAPP - Breakdown of Backend/Frontend
 ## app.js
 > app/javascript/packs/app.js
 
@@ -54,3 +54,5 @@ Therefore, the components work with JS objects but AppState works with Immutable
 
 ![magicCode](https://imageshack.com/a/img924/1609/RV1vBX.png)
 
+## TD: Fetching Logic (How database is saved in appstate)
+## Database Model vs Front end Model
