@@ -1,16 +1,46 @@
-# TAPP - Breakdown of Backend/Frontend
-## app.js
-> app/javascript/packs/app.js
+# TAPPCP
+## TAPPCP Main Components
+> app/javascript/packs/tapp.js
 
-Contains the main component for TAPP application.
-The constructor of the component makes a call to fetch all the data which is then stored in **appState**, and then renders the RouterInst component.
+> app/javascript/packs/cp.js
 
-At the bottom of app.js, this piece of code renders the app under the id of "root".
+Contains the main components for TAPPCP application.
+The constructor of the component makes a call to fetch all the data which is then stored in their designated **appState**, and then renders the RouterInst component.
+
+At the bottom of each main component, this piece of code renders the app under the id of "root".
 
 ![renderRoot](https://imageshack.com/a/img922/3521/sWORWQ.png)
+## Table of Contents
+TAPP
+- tapp.js
+- appState
+- fetching
 
-## appState.js
-> app/javascript/app/appState.js
+## TAPP.js
+On render, there is a condition that checks if the user has been authenticated and if the role of the user is a tapp administrator, in which the application will then render a "Router" .
+
+![tappRenderMethod])()
+
+The router handles displaying the Navbar (`app/javascript/tapp/components/navbar.js`), displaying applicants on any page where an applicant can be selected (`app/javascript/tapp/components/applicantModal.js`),and also renders 5 main components:
+- Courses
+> app/javascript/tapp/components/courses.js
+
+- ABC
+> app/javascript/tapp/components/abc.js
+
+- Assigned
+> app/javascript/tapp/components/assigned.js
+
+- Unassigned
+> app/javascript/tapp/components/unassigned.js
+
+- Summary
+> app/javascript/tapp/components/summary.js
+
+By default, the homepage of TAPP is the summary page.
+
+## TAPP - appState.js
+> app/javascript/tapp/appState.js
 
 A class with an immutable object (_data) and methods to manipulate that object.
 
@@ -54,5 +84,8 @@ Therefore, the components work with JS objects but AppState works with Immutable
 
 ![magicCode](https://imageshack.com/a/img924/1609/RV1vBX.png)
 
+
 ## TD: Fetching Logic (How database is saved in appstate)
+
+
 ## Database Model vs Front end Model
